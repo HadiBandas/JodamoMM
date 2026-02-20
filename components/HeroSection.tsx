@@ -1,7 +1,7 @@
 import React, { useEffect, useRef } from 'react';
 import { Mail, Linkedin, ArrowRight, ArrowDown } from 'lucide-react';
 import { PORTFOLIO_DATA } from '../constants';
-import ProfilePic from '../aseet/Profle Photo/Hadi PP1.webp';
+import ProfilePic from '../aseet/Profle Photo/Hadi PP2.jpg';
 
 export const HeroSection: React.FC = () => {
     const data = PORTFOLIO_DATA;
